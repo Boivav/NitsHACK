@@ -1,0 +1,2 @@
+# NitsHACK
+Hackathon project
